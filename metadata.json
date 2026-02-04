@@ -1,0 +1,5 @@
+{
+  "name": "BRBOOks - Biblioteca Offline Segura",
+  "description": "Uma biblioteca PDF offline e segura onde gestores gerenciam conteúdo e usuários leem sem permissão de download. Inclui insights por IA.",
+  "requestFramePermissions": []
+}
